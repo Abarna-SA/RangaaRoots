@@ -1,0 +1,107 @@
+# ═══════════════════════════════════════════════════
+# Rangaa Roots Monorepo — .gitignore
+# ═══════════════════════════════════════════════════
+
+# ── Dependencies ──────────────────────────────────
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ── Build Outputs ─────────────────────────────────
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# ── Framework Auto-Generated ──────────────────────
+next-env.d.ts
+
+# ── Turborepo ─────────────────────────────────────
+.turbo/
+
+# ── Wrangler / Cloudflare Workers ─────────────────
+.wrangler/
+
+# ── Vercel ────────────────────────────────────────
+.vercel/
+
+# ── Supabase Local State ──────────────────────────
+supabase/.temp/
+supabase/.branches/
+
+# ═══════════════════════════════════════════════════
+# 🔒 SECRETS — NEVER COMMIT
+# ═══════════════════════════════════════════════════
+.env
+.env.*
+!.env.example
+!.env.*.example
+.dev.vars
+!.dev.vars.example
+
+# Certificates & private keys
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# ═══════════════════════════════════════════════════
+# 🔒 BACKEND SOURCE — Private business logic
+#    Structure is documented in apps/backend/STRUCTURE.md
+#    Actual implementation is not public
+# ═══════════════════════════════════════════════════
+apps/backend/src/**/*.ts
+!apps/backend/src/STRUCTURE.md
+
+# ── Debug & Temp Artifacts ────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+curl_*.json
+*.tmp
+*.temp
+dev.log
+tail.log
+
+# ── OS Clutter ────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE & Editor ──────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ═══════════════════════════════════════════════════
+# 🗂 DEV-ONLY / INTERNAL DIRECTORIES
+#    Not relevant for public GitHub viewers
+# ═══════════════════════════════════════════════════
+_archive/
+docs/
+.github/
+
+# ── AI / Agent Planning Files ─────────────────────
+_codebase_audit/
+_dynamic_cms_audit/
+*.audit.md
+CLAUDE.md
+Codebase audit agent.md

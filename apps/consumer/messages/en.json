@@ -1,0 +1,253 @@
+{
+    "common": {
+        "scrollToExplore": "Scroll to explore",
+        "brandName": "Rangaa Roots",
+        "verified": "100% Verified & Authentic",
+        "items": "items",
+        "explore": "Explore",
+        "viewAll": "View All Products",
+        "searchProducts": "Search products...",
+        "since": "Since 2015",
+        "getCatalog": "Get Catalog on WhatsApp",
+        "catalogComingSoon": "Product details coming soon! Contact us on WhatsApp for the full catalog and pricing."
+    },
+    "nav": {
+        "products": "Products",
+        "ourStory": "Our Story",
+        "quality": "Quality",
+        "contact": "Contact"
+    },
+    "hero": {
+        "title": "100% Pure Natural",
+        "subtitle": "Products Store",
+        "tagline": "Rooted in soil. Guided by tradition.",
+        "quote": "Tradition you can taste, Purity you can trust",
+        "shopNow": "Shop Now",
+        "ourStory": "Our Story"
+    },
+    "trustBar": {
+        "fssai": "FSSAI Certified",
+        "organic": "100% Organic",
+        "happyFamilies": "10K+ Happy Families",
+        "farmers": "100+ Farmers",
+        "freeDelivery": "Free Delivery"
+    },
+    "featured": {
+        "label": "Best Sellers",
+        "title": "Products Our Customers Love",
+        "viewAll": "View All Best Sellers",
+        "addToCart": "Add",
+        "bestseller": "Bestseller",
+        "reviews": "reviews"
+    },
+    "farmStory": {
+        "label": "From Soil to Soul",
+        "title": "A Journey Rooted in",
+        "titleHighlight": "Tradition",
+        "step1": {
+            "title": "The Soil",
+            "text": "Our farmers follow ancient methods passed down through generations. No chemicals, no shortcuts — just pure dedication to the earth that feeds us all."
+        },
+        "step2": {
+            "title": "The Care",
+            "text": "Native Indian cows roam freely in green pastures. Their well-being is central to our farming practices, providing natural fertilizers and the purest A2 milk."
+        },
+        "step3": {
+            "title": "The Harvest",
+            "text": "Each grain is harvested at its peak, sun-dried the traditional way, and processed with minimal intervention to retain every nutrient nature intended."
+        },
+        "step4": {
+            "title": "The Heritage",
+            "text": "Rooted in Tamil Nadu's proud culture, every product carries the strength of our heritage — from Jallikattu fields to your family table."
+        }
+    },
+    "templeHeritage": {
+        "quote1": "Tradition is not preserved in books,",
+        "quote2": "but in what we choose to consume.",
+        "description": "From the sacred banks of the Kaveri, where the Srirangam temple has stood for centuries, we draw inspiration to preserve ancient wisdom through pure, organic living.",
+        "location": "Srirangam, Tamil Nadu"
+    },
+    "whyChooseUs": {
+        "label": "Why Rangaa Roots?",
+        "title": "Why Families",
+        "titleHighlight": "Trust Us",
+        "usp": {
+            "organic": {
+                "title": "100% Organic",
+                "description": "No chemicals, no pesticides, no preservatives. Just pure nature, the way it's meant to be. Every product is certified organic."
+            },
+            "farmers": {
+                "title": "Direct from Farmers",
+                "description": "We work directly with 100+ farming families across Tamil Nadu. Fair prices, transparent practices, no middlemen."
+            },
+            "labTested": {
+                "title": "Lab Tested",
+                "description": "Every batch is rigorously tested for purity, safety, and quality before it reaches your home. FSSAI certified."
+            },
+            "delivery": {
+                "title": "Pan-India Delivery",
+                "description": "Farm-fresh products delivered to your doorstep, anywhere in India. Carefully packed to preserve freshness."
+            }
+        },
+        "stats": {
+            "products": "Products",
+            "farmers": "Farmers",
+            "families": "Happy Families",
+            "years": "Years of Trust"
+        }
+    },
+    "testimonials": {
+        "label": "What Our Customers Say",
+        "title": "Loved by Families Across India",
+        "review1": {
+            "name": "Priya Sharma",
+            "location": "Chennai",
+            "text": "The ponni rice is the best I've ever tasted. My family won't eat anything else now! The grain quality is exceptional.",
+            "product": "Organic Ponni Rice"
+        },
+        "review2": {
+            "name": "Karthik R.",
+            "location": "Bangalore",
+            "text": "Pure ghee, just like what my grandmother used to make. The aroma itself tells you it's authentic. Highly recommend!",
+            "product": "A2 Cow Ghee"
+        },
+        "review3": {
+            "name": "Meena Devi",
+            "location": "Trichy",
+            "text": "The ragi flour is so fresh and finely ground. My kids love the ragi dosa I make with it every morning.",
+            "product": "Sprouted Ragi Flour"
+        },
+        "review4": {
+            "name": "Suresh Kumar",
+            "location": "Coimbatore",
+            "text": "Switched to their cold pressed coconut oil 6 months ago. The difference in taste and health is noticeable.",
+            "product": "Cold Pressed Coconut Oil"
+        },
+        "review5": {
+            "name": "Lakshmi N.",
+            "location": "Madurai",
+            "text": "Finally found authentic palm jaggery! Takes me back to my childhood. Pure, natural, and delicious.",
+            "product": "Organic Palm Jaggery"
+        }
+    },
+    "joinCommunity": {
+        "title": "Join Our Family",
+        "description": "Get exclusive offers, new product launches, seasonal recipes, and farm-fresh updates delivered straight to you.",
+        "whatsappCta": "Join WhatsApp Community",
+        "or": "or",
+        "emailPlaceholder": "Your email address",
+        "subscribe": "Subscribe →",
+        "privacy": "We respect your privacy. Unsubscribe anytime."
+    },
+    "products": {
+        "label": "Shop by Category",
+        "title": "From Nature to",
+        "titleHighlight": "Your Table",
+        "description": "Explore our range of certified organic products, each crafted with care and tradition.",
+        "filters": {
+            "all": "All",
+            "rice": "Rice",
+            "millets": "Millets",
+            "gheeOils": "Ghee & Oils",
+            "sweeteners": "Sweeteners",
+            "health": "Health"
+        },
+        "categories": {
+            "rice": {
+                "name": "Rice",
+                "description": "Traditional varieties grown organically"
+            },
+            "millets": {
+                "name": "Millets",
+                "description": "Ancient grains for modern health"
+            },
+            "gheeOils": {
+                "name": "Ghee & Oils",
+                "description": "Pure, cold-pressed, traditional"
+            },
+            "sweeteners": {
+                "name": "Sweeteners",
+                "description": "Natural sweetness from palm & cane"
+            },
+            "palm": {
+                "name": "Palm Products",
+                "description": "Traditional palm-based delicacies"
+            },
+            "malts": {
+                "name": "Malts",
+                "description": "Nutritious sprouted grain malts"
+            },
+            "flour": {
+                "name": "Flour",
+                "description": "Stone-ground, preservative-free"
+            },
+            "healthMix": {
+                "name": "Health Mix",
+                "description": "Traditional sathu maavu blends"
+            },
+            "cosmetics": {
+                "name": "Cosmetics",
+                "description": "Herbal beauty from nature"
+            }
+        }
+    },
+    "quality": {
+        "label": "Quality Promise",
+        "title": "Our Promise to",
+        "titleHighlight": "Purity",
+        "description": "Every step of our process is designed to deliver only the best to your family.",
+        "steps": {
+            "sourcing": {
+                "title": "Authentic Sourcing",
+                "description": "Direct partnerships with certified organic farmers across Tamil Nadu. Every product is traceable to its source."
+            },
+            "control": {
+                "title": "Quality Control",
+                "description": "Rigorous testing at every stage—from harvest to packaging. No compromises on purity or safety."
+            },
+            "sustainability": {
+                "title": "Sustainability",
+                "description": "Eco-friendly packaging, minimal waste processing, and support for renewable farming practices."
+            },
+            "improvement": {
+                "title": "Continuous Improvement",
+                "description": "Always evolving our processes based on research, feedback, and the latest in organic agriculture."
+            }
+        }
+    },
+    "shop": {
+        "title": "All Products",
+        "searchPlaceholder": "Search products...",
+        "showing": "Showing",
+        "productsLabel": "products",
+        "all": "All",
+        "sort": "Sort",
+        "sortBy": "Sort By",
+        "sortRelevance": "Relevance",
+        "sortPriceLow": "Price: Low to High",
+        "sortPriceHigh": "Price: High to Low",
+        "sortRating": "Rating: High to Low",
+        "sortNewest": "Newest First",
+        "sortName": "Name: A-Z",
+        "filter": "Filter",
+        "filters": "Filters",
+        "category": "Category",
+        "rating": "Rating",
+        "availability": "Availability",
+        "inStockOnly": "In Stock Only",
+        "clearAll": "Clear All",
+        "apply": "Apply",
+        "noResults": "No products found",
+        "noResultsDesc": "Try adjusting your filters or search terms."
+    },
+    "productDetail": {
+        "shop": "Shop",
+        "selectSize": "Select Size",
+        "quantity": "Quantity",
+        "highlights": "Product Highlights",
+        "orderWhatsApp": "Order via WhatsApp",
+        "relatedProducts": "You May Also Like",
+        "reviews": "reviews",
+        "outOfStock": "Out of Stock"
+    }
+}

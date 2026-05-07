@@ -1,0 +1,24 @@
+{
+  "name": "rangaa-roots",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@10.8.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:consumer": "turbo dev --filter=@rangaa/consumer",
+    "dev:admin": "turbo dev --filter=@rangaa/admin",
+    "build": "turbo build",
+    "build:consumer": "turbo build --filter=@rangaa/consumer",
+    "build:admin": "turbo build --filter=@rangaa/admin",
+    "dev:backend": "turbo dev --filter=@rangaa/backend",
+    "build:backend": "turbo build --filter=@rangaa/backend",
+    "lint": "turbo lint"
+  },
+  "devDependencies": {
+    "turbo": "^2"
+  }
+}
