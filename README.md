@@ -474,7 +474,8 @@ npm run lint
 
 ## 📜 License
 
-**Private** — All rights reserved. © 2026 Rangaa Roots / Siddhu Saai.
+**Private** — All rights reserved. © 2026 Rangaa Roots .
+
 
 ---
 
